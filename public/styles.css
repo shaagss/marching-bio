@@ -170,13 +170,18 @@ button[type="submit"] {
 }
 
 .card {
-    width: min(90%, 500px);
+    width: 90%;
+    max-width: 50rem;
     background-color: var(--color-cream);
     border: 3px solid var(--color-primary-dark);
     margin: 2rem auto;
     padding: 2rem;
     border-radius: var(--radius-sm);
 }
+
+/* .user-card {
+    max-width: 50rem;
+} */
 
 .user-card, .expr-card {
     height: auto; 
@@ -205,6 +210,11 @@ button[type="submit"] {
     text-align: center;
     font-size: var(--font-md);
     color: black;
+    /* display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10rem; */
 }
 
 .groups-cont h4 {
@@ -221,14 +231,6 @@ button[type="submit"] {
     font-size: var(--font-xs);
 }
 
-.WGI-cont {
-    --border: 3px var(--color-secondary);
-}
-
-.DCI-cont {
-    --border: 3px var(--color-primary);
-}
-
 .WGI-cont, .DCI-cont {
     margin-bottom: 2rem;
     padding-bottom: 1rem;
@@ -238,7 +240,16 @@ button[type="submit"] {
     flex-flow: column nowrap;
     justify-content: flex-start;
     align-items: center;
+    /* max-width: 46rem; */
 }
+
+.WGI-cont {
+    --border: 3px var(--color-secondary);
+}    
+
+.DCI-cont {
+    --border: 3px var(--color-primary);
+}    
 
 .group-img-cont {
     background-color: #00000055;

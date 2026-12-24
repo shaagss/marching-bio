@@ -93,7 +93,7 @@ header button {
 
 .page-divider {
     display: flex;
-    flex-flow: row wrap;
+    flex-flow: column nowrap;
     justify-content: space-around;
     gap: 1.2rem;
 }
